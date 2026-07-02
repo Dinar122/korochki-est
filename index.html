@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Корочки.есть - Главная</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+                <img src="pngwing.com.png" alt="Корочки.есть" height="50" class="me-2">
+                <span>Корочки.есть</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Главная</a></li>
+                    <li class="nav-item"><a class="nav-link" href="login.html">Вход</a></li>
+                    <li class="nav-item"><a class="nav-link" href="register.html">Регистрация</a></li>
+                    <li class="nav-item"><a class="nav-link" href="applications.html">Мои заявки</a></li>
+                    <li class="nav-item"><a class="nav-link" href="new-application.html">Новая заявка</a></li>
+                    <li class="nav-item"><a class="nav-link" href="admin.html">Админка</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mt-4">
+        <!-- Слайдер -->
+        <div id="mainSlider" class="carousel slide mb-5" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#mainSlider" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#mainSlider" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#mainSlider" data-bs-slide-to="2"></button>
+            </div>
+            <div class="carousel-inner rounded-3 shadow">
+                <div class="carousel-item active">
+                    <img src="фон1.webp" class="d-block w-100" alt="Образование" style="height: 400px; object-fit: cover;">
+                    <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-3">
+                        <h3>Получите новые знания</h3>
+                        <p>Онлайн курсы дополнительного профессионального образования</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="фон2.webp" class="d-block w-100" alt="Курсы" style="height: 400px; object-fit: cover;">
+                    <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-3">
+                        <h3>Удобный формат обучения</h3>
+                        <p>Учитесь в любое время и в любом месте</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="фон3.webp" class="d-block w-100" alt="Сертификаты" style="height: 400px; object-fit: cover;">
+                    <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-3">
+                        <h3>Получите сертификат</h3>
+                        <p>Подтвердите свои знания официальным документом</p>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#mainSlider" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#mainSlider" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+
+        <!-- Контент -->
+        <div class="text-center mb-5">
+            <h1>Добро пожаловать на портал «Корочки.есть»</h1>
+            <p class="lead">Информационная система для записи на онлайн курсы ДПО</p>
+        </div>
+
+        <!-- Преимущества -->
+        <div class="row mb-5">
+            <div class="col-md-4 text-center">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title">Широкий выбор курсов</h5>
+                        <p class="card-text">Более 100 программ дополнительного профессионального образования</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 text-center">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title">Официальные документы</h5>
+                        <p class="card-text">Выдаем сертификаты и удостоверения установленного образца</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 text-center">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title">Удобный формат</h5>
+                        <p class="card-text">Обучение онлайн в любое время, доступ к материалам 24/7</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center">
+            <a href="login.html" class="btn btn-primary btn-lg me-2">Войти</a>
+            <a href="register.html" class="btn btn-success btn-lg">Зарегистрироваться</a>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
